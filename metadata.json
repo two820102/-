@@ -1,0 +1,5 @@
+{
+  "name": "撞球派對連線",
+  "description": "一個用於 Kelly Pool (Pea Pool) 遊戲的即時多人發牌和追蹤網頁應用，包含 AI 講評。",
+  "requestFramePermissions": []
+}
